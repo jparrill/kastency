@@ -1,0 +1,27 @@
+{
+  "duration": 60,
+  "concurrency": 10,
+  "rate": 50,
+  "resource_type": "pods",
+  "namespace": "default",
+  "verbose": true,
+  "load_test": {
+    "operations": [
+      {"verb": "GET", "resource": "pods", "weight": 0.5},
+      {"verb": "LIST", "resource": "pods", "weight": 0.3},
+      {"verb": "POST", "resource": "configmaps", "weight": 0.2}
+    ],
+    "warmup": 10,
+    "cooldown": 5
+  },
+  "metrics": {
+    "collection_interval": "5s",
+    "enable_etcd_metrics": true,
+    "prometheus_url": ""
+  },
+  "results": {
+    "output_dir": "./results",
+    "formats": ["json", "csv", "html"],
+    "realtime_display": true
+  }
+}

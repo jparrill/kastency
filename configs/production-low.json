@@ -1,0 +1,27 @@
+{
+  "duration": 60,
+  "concurrency": 3,
+  "rate": 10,
+  "resource_type": "pods",
+  "namespace": "clusters-jparrill-hosted",
+  "verbose": false,
+  "load_test": {
+    "operations": [
+      {"verb": "LIST", "resource": "pods", "weight": 0.7},
+      {"verb": "GET", "resource": "pods", "weight": 0.2},
+      {"verb": "LIST", "resource": "services", "weight": 0.1}
+    ],
+    "warmup": 10,
+    "cooldown": 10
+  },
+  "metrics": {
+    "collection_interval": 5000000000,
+    "enable_etcd_metrics": true,
+    "prometheus_url": ""
+  },
+  "results": {
+    "output_dir": "./results",
+    "formats": ["json", "csv", "html"],
+    "realtime_display": false
+  }
+}

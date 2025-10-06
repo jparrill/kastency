@@ -1,0 +1,142 @@
+# GoReleaser configuration for Kubernetes API Server Performance Testing Tool
+version: 2
+
+# Project details
+project_name: kastency
+
+# Build configuration
+builds:
+  - id: kastency
+    main: ./cmd/main.go
+    binary: kastency
+    env:
+      - CGO_ENABLED=0
+    goos:
+      - linux
+      - darwin
+      - windows
+    goarch:
+      - amd64
+      - arm64
+    # Build flags
+    flags:
+      - -trimpath
+    ldflags:
+      - -s -w
+      - -X main.version={{.Version}}
+      - -X main.commit={{.Commit}}
+      - -X main.date={{.Date}}
+
+# Archive configuration
+archives:
+  - id: kastency
+    name_template: >-
+      {{ .ProjectName }}_
+      {{- title .Os }}_
+      {{- if eq .Arch "amd64" }}x86_64
+      {{- else if eq .Arch "386" }}i386
+      {{- else }}{{ .Arch }}{{ end }}
+      {{- if .Arm }}v{{ .Arm }}{{ end }}
+    # Default tar.gz format for all platforms
+    files:
+      - README.md
+      - LICENSE
+      - configs/sample.json
+      - configs/production-*.json
+      - configs/PRODUCTION-CONFIGS.md
+
+# Checksum
+checksum:
+  name_template: 'checksums.txt'
+
+# Release configuration
+release:
+  # Release name and notes
+  name_template: "Kastency v{{.Version}}"
+
+  # Pre-release configuration
+  prerelease: auto
+
+  # Release notes
+  header: |
+    ## Kastency - Kubernetes API Server Latency Testing Tool v{{.Version}}
+
+    A comprehensive performance testing tool that generates configurable load against the Kubernetes API Server
+    and collects both client-side and server-side latency metrics in real-time.
+
+    ### 🚀 Quick Start
+    ```bash
+    # Basic performance test
+    kastency --duration 60 --rate 10 --verbose
+
+    # Production baseline test
+    kastency -c configs/production-low.json
+
+    # Stress test (use with caution!)
+    kastency -c configs/production-high.json
+    ```
+
+    ### ✨ Key Features
+    - **Dual-perspective monitoring**: Client + Server metrics
+    - **Interactive dashboards**: HTML reports with Chart.js visualizations
+    - **Production-ready configs**: Low, Medium, High load presets
+    - **Multiple export formats**: JSON, CSV, HTML
+    - **Real-time monitoring**: Live metrics collection
+    - **Smart success criteria**: HTTP 404 = success for performance testing
+
+  footer: |
+    ### 📦 Installation
+
+    Download the appropriate binary for your platform from the assets below.
+
+    ### 🔧 Configuration
+
+    The tool supports both command-line flags and JSON configuration files:
+    - Use `--kubeconfig` flag or `KUBECONFIG` environment variable
+    - Production configs available: `production-low.json`, `production-medium.json`, `production-high.json`
+
+    ### 📊 Dashboard Features
+
+    Each test generates an interactive HTML dashboard with:
+    - **Client Latency Timeline**: Your perspective of API response times
+    - **Server Metrics Dashboard**: Internal API Server performance (P50/P95/P99, etcd latency)
+    - **Latency Distribution**: Histogram of response times
+    - **Success Rate Over Time**: Request success patterns
+    - **Throughput Analysis**: Requests per second over time
+
+    ### 📚 Documentation
+
+    - [Production Configurations Guide](https://github.com/jparrill/kastency/blob/main/configs/PRODUCTION-CONFIGS.md)
+    - [Full README](https://github.com/jparrill/kastency/blob/main/README.md)
+
+# Changelog
+changelog:
+  use: github
+  sort: asc
+  abbrev: 0
+  groups:
+    - title: '🚀 Features'
+      regexp: '^.*?feat(\(.+\))??!?:.+$'
+      order: 0
+    - title: '🐛 Bug Fixes'
+      regexp: '^.*?fix(\(.+\))??!?:.+$'
+      order: 1
+    - title: '📊 Performance'
+      regexp: '^.*?perf(\(.+\))??!?:.+$'
+      order: 2
+    - title: '📚 Documentation'
+      regexp: '^.*?docs(\(.+\))??!?:.+$'
+      order: 3
+    - title: '🧪 Tests'
+      regexp: '^.*?test(\(.+\))??!?:.+$'
+      order: 4
+    - title: Other
+      order: 999
+  filters:
+    exclude:
+      - '^.*?chore(\(.+\))??!?:.+$'
+      - '^.*?ci(\(.+\))??!?:.+$'
+
+# Metadata
+metadata:
+  mod_timestamp: '{{ .CommitTimestamp }}'

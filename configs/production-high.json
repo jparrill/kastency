@@ -1,0 +1,30 @@
+{
+  "duration": 180,
+  "concurrency": 20,
+  "rate": 150,
+  "resource_type": "pods",
+  "namespace": "clusters-jparrill-hosted",
+  "verbose": false,
+  "load_test": {
+    "operations": [
+      {"verb": "LIST", "resource": "pods", "weight": 0.4},
+      {"verb": "GET", "resource": "pods", "weight": 0.25},
+      {"verb": "LIST", "resource": "services", "weight": 0.15},
+      {"verb": "LIST", "resource": "configmaps", "weight": 0.1},
+      {"verb": "CREATE", "resource": "configmaps", "weight": 0.05},
+      {"verb": "DELETE", "resource": "configmaps", "weight": 0.05}
+    ],
+    "warmup": 20,
+    "cooldown": 20
+  },
+  "metrics": {
+    "collection_interval": 2000000000,
+    "enable_etcd_metrics": true,
+    "prometheus_url": ""
+  },
+  "results": {
+    "output_dir": "./results",
+    "formats": ["json", "csv", "html"],
+    "realtime_display": true
+  }
+}
