@@ -1,0 +1,3966 @@
+{
+  "config": {
+    "duration": 60,
+    "concurrency": 10,
+    "rate": 50,
+    "resource_type": "pods",
+    "namespace": "default",
+    "verbose": false,
+    "load_test": {
+      "operations": [
+        {
+          "verb": "LIST",
+          "resource": "pods",
+          "weight": 0.8
+        },
+        {
+          "verb": "LIST",
+          "resource": "services",
+          "weight": 0.2
+        }
+      ],
+      "warmup": 5,
+      "cooldown": 5
+    },
+    "metrics": {
+      "collection_interval": 3000000000,
+      "enable_etcd_metrics": true,
+      "prometheus_url": ""
+    },
+    "results": {
+      "output_dir": "./results",
+      "formats": [
+        "json",
+        "csv",
+        "html"
+      ],
+      "realtime_display": true
+    }
+  },
+  "start_time": "2025-10-06T15:38:07.822874+02:00",
+  "end_time": "2025-10-06T15:39:17.824597+02:00",
+  "duration": 70001104000,
+  "client_metrics": [
+    {
+      "timestamp": "2025-10-06T15:38:08.223301+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 124982333,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:08.024093+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 324203833,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:08.42414+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100867500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:08.624154+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100645750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:08.824174+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100985667,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:09.024136+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100819125,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:09.224163+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101700500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:09.424127+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101949459,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:09.623257+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100648542,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:09.824153+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100826292,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:10.024131+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101021667,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:10.224182+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101718541,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:10.424008+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100619333,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:10.624149+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101849375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:10.824141+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100441750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:11.023353+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 245979917,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:11.223138+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 244285167,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:11.423271+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100454250,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:11.624127+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100780334,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:11.824174+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100400792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:12.024135+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100670792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:12.224148+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100462041,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:12.424201+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101521416,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:12.62416+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101366916,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:12.824153+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 123959,
+      "success": false,
+      "error_message": "client rate limiter Wait returned an error: context deadline exceeded",
+      "status_code": 500
+    },
+    {
+      "timestamp": "2025-10-06T15:38:13.025375+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101552958,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:13.225397+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101563708,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:13.425416+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101937792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:13.625373+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101709875,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:13.82433+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100830583,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:14.025163+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 103776875,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:14.224913+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100957042,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:14.425378+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100569125,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:14.625407+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101007750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:14.825386+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101384750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:15.025431+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101644042,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:15.225419+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101662500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:15.424799+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101002875,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:15.625418+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101307292,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:15.82538+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101520083,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:16.02543+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101266333,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:16.224495+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101699542,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:16.425405+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101473584,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:16.625411+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102094958,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:16.824374+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100480167,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:17.02496+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100771458,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:17.224531+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101433667,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:17.425408+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101685584,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:17.625383+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101712791,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:17.824495+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101376833,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:18.025414+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101836875,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:18.22541+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102327583,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:18.425408+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101512125,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:18.624973+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101370708,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:18.825423+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101276583,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:19.025433+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101629834,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:19.225456+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101387667,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:19.424977+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100819833,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:19.625446+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101797833,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:19.824423+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100913459,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:20.024531+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100245208,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:20.224381+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100401667,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:20.425438+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101628959,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:20.625454+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101378542,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:20.825422+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100590334,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:21.025431+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101563167,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:21.225074+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100853542,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:21.425536+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101902334,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:21.625461+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101646375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:21.825459+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101318417,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:22.025146+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101095916,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:22.225449+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102062041,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:22.425457+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101709000,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:22.625468+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102077792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:22.824452+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101036791,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:23.024452+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101279750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:23.224671+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101373250,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:23.425458+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102294291,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:23.625502+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102084834,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:23.825467+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101596917,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:24.025494+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101540958,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:24.2258+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101208625,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:24.425475+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102295041,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:24.624613+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101472375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:24.825466+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101669584,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:25.025478+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 104106583,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:25.225535+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101806583,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:25.424574+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101963084,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:25.625504+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101897375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:25.824501+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101179167,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:26.025073+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100489291,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:26.224953+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101158000,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:26.425482+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101852375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:26.624593+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101399500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:26.825502+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101484292,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:27.025514+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101890666,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:27.225569+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101367750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:27.425483+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101773625,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:27.625346+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101619584,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:27.825534+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101260667,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:28.024766+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101104917,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:28.225333+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101333708,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:28.424799+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101484667,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:28.62554+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 104074958,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:28.824526+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101113333,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:29.024773+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 102961667,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:29.224518+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101375875,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:29.425305+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101960000,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:29.625363+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101745792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:29.825561+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 102084959,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:30.025526+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101495583,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:30.225527+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101562375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:30.425683+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101440916,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:30.625432+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101791834,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:30.825604+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101039875,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:31.025524+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101412333,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:31.22557+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101704750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:31.42553+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101467708,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:31.625553+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 102071417,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:31.824619+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101052750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:32.024804+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101565333,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:32.22451+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 102271291,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:32.425536+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101624042,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:32.62546+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101955542,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:32.825539+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101553291,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:33.025549+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101161042,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:33.224742+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100649041,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:33.425552+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101309375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:33.624962+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101249792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:33.824664+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101751542,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:34.024669+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102243625,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:34.225574+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101508042,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:34.425048+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101048917,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:34.624926+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101654791,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:34.8246+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101242209,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:35.024733+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100733458,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:35.224835+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101044375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:35.425542+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101554375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:35.626405+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101560042,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:35.825596+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101518375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:36.025572+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101826500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:36.225931+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101142625,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:36.425591+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101684708,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:36.624952+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101102292,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:36.82561+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101647417,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:37.025605+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101522542,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:37.225578+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101453042,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:37.425629+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101336458,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:37.625612+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 105623167,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:37.824606+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101936416,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:38.024687+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101034375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:38.225333+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100848250,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:38.425587+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102114417,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:38.625592+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101661500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:38.825031+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101776750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:39.025581+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101168458,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:39.225496+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100251083,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:39.425584+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100199625,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:39.625315+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100432250,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:39.825601+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101395000,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:40.025133+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100870292,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:40.225255+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100764708,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:40.424721+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101576000,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:40.625605+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101535917,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:40.824697+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101211750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:41.025173+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100668041,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:41.22467+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101317792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:41.425605+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101329459,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:41.625672+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101354792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:41.82563+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101386375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:42.025641+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101493917,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:42.225641+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 104640958,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:42.425643+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101705667,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:42.625465+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101759666,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:42.825643+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102314959,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:43.026217+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101027000,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:43.224862+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101020709,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:43.424995+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101474500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:43.625421+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102177583,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:43.824601+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101223167,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:44.024667+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101275333,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:44.224655+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100019416,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:44.424973+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100874792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:44.625552+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101115166,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:44.825669+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101756875,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:45.025678+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101529791,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:45.225769+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101333584,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:45.425216+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100541459,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:45.625581+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101460458,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:45.825693+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101299625,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:46.025671+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101629459,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:46.22568+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101645917,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:46.42516+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101762541,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:46.625678+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101646584,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:46.824696+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101648792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:47.024666+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101541750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:47.225217+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101004208,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:47.42567+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101185792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:47.625177+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100805000,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:47.825689+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101439750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:48.02565+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101682958,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:48.225721+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101170542,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:48.425367+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101644875,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:48.62571+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101550417,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:48.825694+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101773834,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:49.025728+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 102092084,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:49.225551+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101865500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:49.42571+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101401542,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:49.625501+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 102181750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:49.824768+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101657917,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:50.024926+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 100856792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:50.224837+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101458208,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:50.425702+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101626041,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:50.625718+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101520333,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:50.825724+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101180250,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:51.025587+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101785041,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:51.225692+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101579500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:51.425617+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101700416,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:51.625721+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101338167,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:51.825663+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101264250,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:52.025188+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 102899042,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:52.225694+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101831375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:52.425911+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101229416,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:52.625774+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101577750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:52.824751+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101612250,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:53.024911+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100917625,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:53.224738+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100778916,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:53.425701+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101864625,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:53.625745+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101301708,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:53.8258+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101441833,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:54.025753+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101552833,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:54.225817+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101147584,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:54.424963+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101169625,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:54.625798+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101557166,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:54.82573+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101753375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:55.02578+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101221667,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:55.225705+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101364750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:55.425777+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101485000,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:55.625776+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101467000,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:55.824796+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101120583,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:56.024879+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100947375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:56.225048+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101076291,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:56.425755+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101470292,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:56.625917+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101225375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:56.825802+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101187500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:57.025724+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101357542,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:57.225796+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101250291,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:57.425823+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101422000,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:57.625319+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101395291,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:57.825815+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101542667,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:58.025757+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101535459,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:58.225789+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101305792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:58.425585+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101356250,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:58.625769+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102227542,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:58.824797+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101264875,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:59.025654+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102028959,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:59.22528+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100368125,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:59.425769+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101306625,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:59.625879+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101485375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:38:59.82673+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101628500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:00.025112+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101036417,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:00.225628+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102205916,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:00.425797+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101504375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:00.625728+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101081833,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:00.825825+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100831792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:01.025833+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101664625,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:01.225332+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101215916,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:01.42551+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100725958,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:01.625357+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102773792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:01.824858+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101154625,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:02.025451+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101154750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:02.22493+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100835541,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:02.425815+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101413000,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:02.625825+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101560667,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:02.825472+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101587292,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:03.025833+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 104515791,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:03.224833+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101394375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:03.425839+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101451792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:03.62584+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101887500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:03.825863+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101783792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:04.025878+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101673041,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:04.225853+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101301750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:04.425842+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102231791,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:04.625848+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 102686291,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:04.824836+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101417541,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:05.025676+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101617375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:05.22544+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100632750,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:05.425827+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101555958,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:05.625877+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101545500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:05.825518+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100557000,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:06.025868+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101223042,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:06.225886+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101625709,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:06.425862+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101848500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:06.625849+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101364333,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:06.825853+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101268875,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:07.02505+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101782375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:07.225858+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101764875,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:07.425847+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101383667,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:07.625866+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101434000,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:07.824882+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101629709,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:08.025426+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 100511542,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:08.225529+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101011416,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:08.425842+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 103150625,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:08.625918+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101693500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:08.825894+02:00",
+      "operation": "LIST",
+      "resource": "pods",
+      "namespace": "default",
+      "latency": 101590500,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:09.025891+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 102127375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:09.225868+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101740417,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:09.425907+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101304375,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:09.625916+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101435708,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:09.825875+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101898417,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:10.025611+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101388042,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:10.225881+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101136792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:10.425591+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101465333,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:10.625658+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101443083,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:10.824979+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101223791,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:11.025836+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101573166,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:11.224892+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101250333,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:11.425883+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101548916,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:11.625907+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101000334,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:11.825863+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101807792,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:12.025915+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 102946875,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:12.225917+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101365958,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:12.424949+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 101545709,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:12.625075+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 102237208,
+      "success": true,
+      "status_code": 200
+    },
+    {
+      "timestamp": "2025-10-06T15:39:12.825925+02:00",
+      "operation": "LIST",
+      "resource": "services",
+      "namespace": "default",
+      "latency": 143292,
+      "success": false,
+      "error_message": "client rate limiter Wait returned an error: context deadline exceeded",
+      "status_code": 500
+    }
+  ],
+  "server_metrics": [
+    {
+      "timestamp": "2025-10-06T15:38:11.565879+02:00",
+      "latency_p50": 10369978,
+      "latency_p95": 23905687,
+      "latency_p99": 53839575,
+      "request_rate": 337251,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:14.266459+02:00",
+      "latency_p50": 10369349,
+      "latency_p95": 23905624,
+      "latency_p99": 53837390,
+      "request_rate": 337265,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:17.259218+02:00",
+      "latency_p50": 10368676,
+      "latency_p95": 23905557,
+      "latency_p99": 53835049,
+      "request_rate": 337280,
+      "error_rate": 0,
+      "inflight_requests": 2,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:20.2577+02:00",
+      "latency_p50": 10368002,
+      "latency_p95": 23905490,
+      "latency_p99": 53832709,
+      "request_rate": 337295,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:23.255405+02:00",
+      "latency_p50": 10367329,
+      "latency_p95": 23905422,
+      "latency_p99": 53830368,
+      "request_rate": 337310,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:26.257063+02:00",
+      "latency_p50": 10366655,
+      "latency_p95": 23905355,
+      "latency_p99": 53828027,
+      "request_rate": 337325,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:29.263429+02:00",
+      "latency_p50": 10365981,
+      "latency_p95": 23905287,
+      "latency_p99": 53825686,
+      "request_rate": 337340,
+      "error_rate": 0,
+      "inflight_requests": 2,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:32.265562+02:00",
+      "latency_p50": 10365981,
+      "latency_p95": 23905287,
+      "latency_p99": 53825686,
+      "request_rate": 337340,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:35.261432+02:00",
+      "latency_p50": 10365532,
+      "latency_p95": 23905243,
+      "latency_p99": 53824126,
+      "request_rate": 337350,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:38.263381+02:00",
+      "latency_p50": 10364859,
+      "latency_p95": 23905175,
+      "latency_p99": 53821785,
+      "request_rate": 337365,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:41.261946+02:00",
+      "latency_p50": 10364185,
+      "latency_p95": 23905108,
+      "latency_p99": 53819444,
+      "request_rate": 337380,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:44.264648+02:00",
+      "latency_p50": 10363511,
+      "latency_p95": 23905040,
+      "latency_p99": 53817103,
+      "request_rate": 337395,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:47.252633+02:00",
+      "latency_p50": 10362838,
+      "latency_p95": 23904973,
+      "latency_p99": 53814762,
+      "request_rate": 337409,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:50.278522+02:00",
+      "latency_p50": 10362389,
+      "latency_p95": 23904928,
+      "latency_p99": 53813202,
+      "request_rate": 337420,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:53.260905+02:00",
+      "latency_p50": 10362389,
+      "latency_p95": 23904928,
+      "latency_p99": 53813202,
+      "request_rate": 337420,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:56.272315+02:00",
+      "latency_p50": 10361715,
+      "latency_p95": 23904861,
+      "latency_p99": 53810861,
+      "request_rate": 337435,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:38:59.265567+02:00",
+      "latency_p50": 10361041,
+      "latency_p95": 23904793,
+      "latency_p99": 53808520,
+      "request_rate": 337450,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:39:02.273753+02:00",
+      "latency_p50": 10360368,
+      "latency_p95": 23904726,
+      "latency_p99": 53806179,
+      "request_rate": 337465,
+      "error_rate": 0,
+      "inflight_requests": 2,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:39:05.290612+02:00",
+      "latency_p50": 10359694,
+      "latency_p95": 23904659,
+      "latency_p99": 53803838,
+      "request_rate": 337480,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:39:08.279732+02:00",
+      "latency_p50": 10359020,
+      "latency_p95": 23904591,
+      "latency_p99": 53801498,
+      "request_rate": 337495,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:39:11.280352+02:00",
+      "latency_p50": 10358796,
+      "latency_p95": 23904569,
+      "latency_p99": 53800717,
+      "request_rate": 337500,
+      "error_rate": 0,
+      "inflight_requests": 2,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:39:14.393651+02:00",
+      "latency_p50": 10358796,
+      "latency_p95": 23904569,
+      "latency_p99": 53800717,
+      "request_rate": 337500,
+      "error_rate": 0,
+      "inflight_requests": 1,
+      "etcd_latency": 4750000
+    },
+    {
+      "timestamp": "2025-10-06T15:39:17.579694+02:00",
+      "latency_p50": 10358796,
+      "latency_p95": 23904569,
+      "latency_p99": 53800717,
+      "request_rate": 337500,
+      "error_rate": 0,
+      "inflight_requests": 2,
+      "etcd_latency": 4750000
+    }
+  ],
+  "client_stats": {
+    "total_requests": 325,
+    "successful_requests": 323,
+    "failed_requests": 2,
+    "success_rate": 99.38461538461539,
+    "error_rate": 0.6153846153846154,
+    "latency": {
+      "min": 123959,
+      "max": 324203833,
+      "mean": 102495598,
+      "median": 101465333,
+      "p90": 102084959,
+      "p95": 102327583,
+      "p99": 124982333,
+      "stddev": 18544464
+    },
+    "requests_per_second": 4.642783919522183,
+    "operation_stats": {
+      "LIST_pods": {
+        "count": 265,
+        "success_rate": 99.62264150943396,
+        "latency": {
+          "min": 123959,
+          "max": 324203833,
+          "mean": 103070534,
+          "median": 101422000,
+          "p90": 102062041,
+          "p95": 102327583,
+          "p99": 244285167,
+          "stddev": 19537056
+        }
+      },
+      "LIST_services": {
+        "count": 60,
+        "success_rate": 98.33333333333333,
+        "latency": {
+          "min": 143292,
+          "max": 102961667,
+          "mean": 99956297,
+          "median": 101565333,
+          "p90": 102181750,
+          "p95": 102899042,
+          "p99": 102961667,
+          "stddev": 13001608
+        }
+      }
+    }
+  },
+  "server_stats": {
+    "samples_collected": 23,
+    "latency": {
+      "p50": {
+        "min": 10358796,
+        "max": 10369978,
+        "mean": 10363733,
+        "median": 10363511,
+        "values": [
+          {
+            "timestamp": "2025-10-06T15:38:11.565879+02:00",
+            "value": 10369978
+          },
+          {
+            "timestamp": "2025-10-06T15:38:14.266459+02:00",
+            "value": 10369349
+          },
+          {
+            "timestamp": "2025-10-06T15:38:17.259218+02:00",
+            "value": 10368676
+          },
+          {
+            "timestamp": "2025-10-06T15:38:20.2577+02:00",
+            "value": 10368002
+          },
+          {
+            "timestamp": "2025-10-06T15:38:23.255405+02:00",
+            "value": 10367329
+          },
+          {
+            "timestamp": "2025-10-06T15:38:26.257063+02:00",
+            "value": 10366655
+          },
+          {
+            "timestamp": "2025-10-06T15:38:29.263429+02:00",
+            "value": 10365981
+          },
+          {
+            "timestamp": "2025-10-06T15:38:32.265562+02:00",
+            "value": 10365981
+          },
+          {
+            "timestamp": "2025-10-06T15:38:35.261432+02:00",
+            "value": 10365532
+          },
+          {
+            "timestamp": "2025-10-06T15:38:38.263381+02:00",
+            "value": 10364859
+          },
+          {
+            "timestamp": "2025-10-06T15:38:41.261946+02:00",
+            "value": 10364185
+          },
+          {
+            "timestamp": "2025-10-06T15:38:44.264648+02:00",
+            "value": 10363511
+          },
+          {
+            "timestamp": "2025-10-06T15:38:47.252633+02:00",
+            "value": 10362838
+          },
+          {
+            "timestamp": "2025-10-06T15:38:50.278522+02:00",
+            "value": 10362389
+          },
+          {
+            "timestamp": "2025-10-06T15:38:53.260905+02:00",
+            "value": 10362389
+          },
+          {
+            "timestamp": "2025-10-06T15:38:56.272315+02:00",
+            "value": 10361715
+          },
+          {
+            "timestamp": "2025-10-06T15:38:59.265567+02:00",
+            "value": 10361041
+          },
+          {
+            "timestamp": "2025-10-06T15:39:02.273753+02:00",
+            "value": 10360368
+          },
+          {
+            "timestamp": "2025-10-06T15:39:05.290612+02:00",
+            "value": 10359694
+          },
+          {
+            "timestamp": "2025-10-06T15:39:08.279732+02:00",
+            "value": 10359020
+          },
+          {
+            "timestamp": "2025-10-06T15:39:11.280352+02:00",
+            "value": 10358796
+          },
+          {
+            "timestamp": "2025-10-06T15:39:14.393651+02:00",
+            "value": 10358796
+          },
+          {
+            "timestamp": "2025-10-06T15:39:17.579694+02:00",
+            "value": 10358796
+          }
+        ]
+      },
+      "p95": {
+        "min": 23904569,
+        "max": 23905687,
+        "mean": 23905062,
+        "median": 23905040,
+        "values": [
+          {
+            "timestamp": "2025-10-06T15:38:11.565879+02:00",
+            "value": 23905687
+          },
+          {
+            "timestamp": "2025-10-06T15:38:14.266459+02:00",
+            "value": 23905624
+          },
+          {
+            "timestamp": "2025-10-06T15:38:17.259218+02:00",
+            "value": 23905557
+          },
+          {
+            "timestamp": "2025-10-06T15:38:20.2577+02:00",
+            "value": 23905490
+          },
+          {
+            "timestamp": "2025-10-06T15:38:23.255405+02:00",
+            "value": 23905422
+          },
+          {
+            "timestamp": "2025-10-06T15:38:26.257063+02:00",
+            "value": 23905355
+          },
+          {
+            "timestamp": "2025-10-06T15:38:29.263429+02:00",
+            "value": 23905287
+          },
+          {
+            "timestamp": "2025-10-06T15:38:32.265562+02:00",
+            "value": 23905287
+          },
+          {
+            "timestamp": "2025-10-06T15:38:35.261432+02:00",
+            "value": 23905243
+          },
+          {
+            "timestamp": "2025-10-06T15:38:38.263381+02:00",
+            "value": 23905175
+          },
+          {
+            "timestamp": "2025-10-06T15:38:41.261946+02:00",
+            "value": 23905108
+          },
+          {
+            "timestamp": "2025-10-06T15:38:44.264648+02:00",
+            "value": 23905040
+          },
+          {
+            "timestamp": "2025-10-06T15:38:47.252633+02:00",
+            "value": 23904973
+          },
+          {
+            "timestamp": "2025-10-06T15:38:50.278522+02:00",
+            "value": 23904928
+          },
+          {
+            "timestamp": "2025-10-06T15:38:53.260905+02:00",
+            "value": 23904928
+          },
+          {
+            "timestamp": "2025-10-06T15:38:56.272315+02:00",
+            "value": 23904861
+          },
+          {
+            "timestamp": "2025-10-06T15:38:59.265567+02:00",
+            "value": 23904793
+          },
+          {
+            "timestamp": "2025-10-06T15:39:02.273753+02:00",
+            "value": 23904726
+          },
+          {
+            "timestamp": "2025-10-06T15:39:05.290612+02:00",
+            "value": 23904659
+          },
+          {
+            "timestamp": "2025-10-06T15:39:08.279732+02:00",
+            "value": 23904591
+          },
+          {
+            "timestamp": "2025-10-06T15:39:11.280352+02:00",
+            "value": 23904569
+          },
+          {
+            "timestamp": "2025-10-06T15:39:14.393651+02:00",
+            "value": 23904569
+          },
+          {
+            "timestamp": "2025-10-06T15:39:17.579694+02:00",
+            "value": 23904569
+          }
+        ]
+      },
+      "p99": {
+        "min": 53800717,
+        "max": 53839575,
+        "mean": 53817876,
+        "median": 53817103,
+        "values": [
+          {
+            "timestamp": "2025-10-06T15:38:11.565879+02:00",
+            "value": 53839575
+          },
+          {
+            "timestamp": "2025-10-06T15:38:14.266459+02:00",
+            "value": 53837390
+          },
+          {
+            "timestamp": "2025-10-06T15:38:17.259218+02:00",
+            "value": 53835049
+          },
+          {
+            "timestamp": "2025-10-06T15:38:20.2577+02:00",
+            "value": 53832709
+          },
+          {
+            "timestamp": "2025-10-06T15:38:23.255405+02:00",
+            "value": 53830368
+          },
+          {
+            "timestamp": "2025-10-06T15:38:26.257063+02:00",
+            "value": 53828027
+          },
+          {
+            "timestamp": "2025-10-06T15:38:29.263429+02:00",
+            "value": 53825686
+          },
+          {
+            "timestamp": "2025-10-06T15:38:32.265562+02:00",
+            "value": 53825686
+          },
+          {
+            "timestamp": "2025-10-06T15:38:35.261432+02:00",
+            "value": 53824126
+          },
+          {
+            "timestamp": "2025-10-06T15:38:38.263381+02:00",
+            "value": 53821785
+          },
+          {
+            "timestamp": "2025-10-06T15:38:41.261946+02:00",
+            "value": 53819444
+          },
+          {
+            "timestamp": "2025-10-06T15:38:44.264648+02:00",
+            "value": 53817103
+          },
+          {
+            "timestamp": "2025-10-06T15:38:47.252633+02:00",
+            "value": 53814762
+          },
+          {
+            "timestamp": "2025-10-06T15:38:50.278522+02:00",
+            "value": 53813202
+          },
+          {
+            "timestamp": "2025-10-06T15:38:53.260905+02:00",
+            "value": 53813202
+          },
+          {
+            "timestamp": "2025-10-06T15:38:56.272315+02:00",
+            "value": 53810861
+          },
+          {
+            "timestamp": "2025-10-06T15:38:59.265567+02:00",
+            "value": 53808520
+          },
+          {
+            "timestamp": "2025-10-06T15:39:02.273753+02:00",
+            "value": 53806179
+          },
+          {
+            "timestamp": "2025-10-06T15:39:05.290612+02:00",
+            "value": 53803838
+          },
+          {
+            "timestamp": "2025-10-06T15:39:08.279732+02:00",
+            "value": 53801498
+          },
+          {
+            "timestamp": "2025-10-06T15:39:11.280352+02:00",
+            "value": 53800717
+          },
+          {
+            "timestamp": "2025-10-06T15:39:14.393651+02:00",
+            "value": 53800717
+          },
+          {
+            "timestamp": "2025-10-06T15:39:17.579694+02:00",
+            "value": 53800717
+          }
+        ]
+      },
+      "etcd": {
+        "min": 4750000,
+        "max": 4750000,
+        "mean": 4750000,
+        "median": 4750000,
+        "values": [
+          {
+            "timestamp": "2025-10-06T15:38:11.565879+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:14.266459+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:17.259218+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:20.2577+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:23.255405+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:26.257063+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:29.263429+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:32.265562+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:35.261432+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:38.263381+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:41.261946+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:44.264648+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:47.252633+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:50.278522+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:53.260905+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:56.272315+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:38:59.265567+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:39:02.273753+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:39:05.290612+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:39:08.279732+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:39:11.280352+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:39:14.393651+02:00",
+            "value": 4750000
+          },
+          {
+            "timestamp": "2025-10-06T15:39:17.579694+02:00",
+            "value": 4750000
+          }
+        ]
+      }
+    },
+    "throughput": {
+      "request_rate": {
+        "min": 337251,
+        "max": 337500,
+        "mean": 337390,
+        "median": 337395,
+        "values": [
+          {
+            "timestamp": "2025-10-06T15:38:11.565879+02:00",
+            "value": 337251
+          },
+          {
+            "timestamp": "2025-10-06T15:38:14.266459+02:00",
+            "value": 337265
+          },
+          {
+            "timestamp": "2025-10-06T15:38:17.259218+02:00",
+            "value": 337280
+          },
+          {
+            "timestamp": "2025-10-06T15:38:20.2577+02:00",
+            "value": 337295
+          },
+          {
+            "timestamp": "2025-10-06T15:38:23.255405+02:00",
+            "value": 337310
+          },
+          {
+            "timestamp": "2025-10-06T15:38:26.257063+02:00",
+            "value": 337325
+          },
+          {
+            "timestamp": "2025-10-06T15:38:29.263429+02:00",
+            "value": 337340
+          },
+          {
+            "timestamp": "2025-10-06T15:38:32.265562+02:00",
+            "value": 337340
+          },
+          {
+            "timestamp": "2025-10-06T15:38:35.261432+02:00",
+            "value": 337350
+          },
+          {
+            "timestamp": "2025-10-06T15:38:38.263381+02:00",
+            "value": 337365
+          },
+          {
+            "timestamp": "2025-10-06T15:38:41.261946+02:00",
+            "value": 337380
+          },
+          {
+            "timestamp": "2025-10-06T15:38:44.264648+02:00",
+            "value": 337395
+          },
+          {
+            "timestamp": "2025-10-06T15:38:47.252633+02:00",
+            "value": 337409
+          },
+          {
+            "timestamp": "2025-10-06T15:38:50.278522+02:00",
+            "value": 337420
+          },
+          {
+            "timestamp": "2025-10-06T15:38:53.260905+02:00",
+            "value": 337420
+          },
+          {
+            "timestamp": "2025-10-06T15:38:56.272315+02:00",
+            "value": 337435
+          },
+          {
+            "timestamp": "2025-10-06T15:38:59.265567+02:00",
+            "value": 337450
+          },
+          {
+            "timestamp": "2025-10-06T15:39:02.273753+02:00",
+            "value": 337465
+          },
+          {
+            "timestamp": "2025-10-06T15:39:05.290612+02:00",
+            "value": 337480
+          },
+          {
+            "timestamp": "2025-10-06T15:39:08.279732+02:00",
+            "value": 337495
+          },
+          {
+            "timestamp": "2025-10-06T15:39:11.280352+02:00",
+            "value": 337500
+          },
+          {
+            "timestamp": "2025-10-06T15:39:14.393651+02:00",
+            "value": 337500
+          },
+          {
+            "timestamp": "2025-10-06T15:39:17.579694+02:00",
+            "value": 337500
+          }
+        ]
+      },
+      "inflight_requests": {
+        "min": 1,
+        "max": 2,
+        "mean": 1,
+        "median": 1,
+        "values": [
+          {
+            "timestamp": "2025-10-06T15:38:11.565879+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:38:14.266459+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:38:17.259218+02:00",
+            "value": 2
+          },
+          {
+            "timestamp": "2025-10-06T15:38:20.2577+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:38:23.255405+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:38:26.257063+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:38:29.263429+02:00",
+            "value": 2
+          },
+          {
+            "timestamp": "2025-10-06T15:38:32.265562+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:38:35.261432+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:38:38.263381+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:38:41.261946+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:38:44.264648+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:38:47.252633+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:38:50.278522+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:38:53.260905+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:38:56.272315+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:38:59.265567+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:39:02.273753+02:00",
+            "value": 2
+          },
+          {
+            "timestamp": "2025-10-06T15:39:05.290612+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:39:08.279732+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:39:11.280352+02:00",
+            "value": 2
+          },
+          {
+            "timestamp": "2025-10-06T15:39:14.393651+02:00",
+            "value": 1
+          },
+          {
+            "timestamp": "2025-10-06T15:39:17.579694+02:00",
+            "value": 2
+          }
+        ]
+      }
+    },
+    "errors": {
+      "error_rate": {
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "median": 0,
+        "values": [
+          {
+            "timestamp": "2025-10-06T15:38:11.565879+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:14.266459+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:17.259218+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:20.2577+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:23.255405+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:26.257063+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:29.263429+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:32.265562+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:35.261432+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:38.263381+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:41.261946+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:44.264648+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:47.252633+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:50.278522+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:53.260905+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:56.272315+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:38:59.265567+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:39:02.273753+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:39:05.290612+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:39:08.279732+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:39:11.280352+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:39:14.393651+02:00",
+            "value": 0
+          },
+          {
+            "timestamp": "2025-10-06T15:39:17.579694+02:00",
+            "value": 0
+          }
+        ]
+      }
+    }
+  },
+  "correlation": {
+    "client_server_latency_correlation": 0,
+    "load_latency_correlation": 0,
+    "summary": "Analyzed 325 client requests and 23 server metric samples"
+  }
+}
